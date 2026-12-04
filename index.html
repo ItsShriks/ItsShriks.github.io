@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shrikar Nakhye, robotics engineer. ROS 2 integration, navigation and SLAM, whole-body control and perception on real robots.">
+  <meta name="author" content="Shrikar Nakhye">
+  <title>Shrikar Nakhye | Robotics Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">SHRIKAR<span class="logo-dot"></span></a>
+    <nav class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#media" class="nav-link">Media</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#publications" class="nav-link">Publications</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <div class="hero-subtitle">
+          <i data-lucide="cpu" class="hero-badge-icon"></i>
+          Robotics engineer, Bonn, Germany
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm
+          <span class="hero-name">Shrikar Nakhye</span>
+        </h1>
+        <div class="hero-typing">
+          <span id="typing-text"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          I build and integrate ROS 2 software on real robots: sensor and actuator bring-up, navigation and SLAM, whole-body control and perception. 4+ years in robotics, including 2 years full time in industry. M.Sc. Autonomous Systems at H-BRS, finishing February 2027.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            View my work
+            <i data-lucide="arrow-right" size="18"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            Get in touch
+            <i data-lucide="mail" size="18"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="hero-frame">
+          <img src="images/Self_Pic.jpg" alt="Shrikar Nakhye" class="hero-img">
+          <div class="hero-badge">
+            <i data-lucide="award" class="hero-badge-icon"></i>
+            <div class="hero-badge-text">
+              <h4>RoboCup German Open 2025</h4>
+              <p>b-it bots @Home</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-in-section">
+      <h2 class="section-title">About <span>me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am the main developer of the ROS 2 stack for Steve, a mobile manipulator at the Humanoid Robots Lab of the University of Bonn. Its base, UR5e arm, gripper, LiDARs, cameras and IMU come up hands-off at power-on, and the same code runs in Gazebo, MuJoCo and on the real robot.
+          </p>
+          <p>
+            My master thesis lets the robot grasp while it keeps driving, by coupling a visibility-aware MPC planner with a TSID controller. Before my master's I spent two years at Sakar Robotics in Pune, integrating sensors and ROS navigation on autonomous robots and running the team's Scrum process.
+          </p>
+          <p>
+            I am available full time from January 2027 and open to relocating.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="highlight-num">7</div>
+            <div class="highlight-title">Autonomous platforms</div>
+            <div class="highlight-desc">Contributed at Sakar Robotics, 2 delivered end-to-end</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">0.01&nbsp;cm</div>
+            <div class="highlight-title">End-effector error</div>
+            <div class="highlight-desc">RMS, 9-DOF whole-body controller while the base moves</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">75%</div>
+            <div class="highlight-title">Tracking success</div>
+            <div class="highlight-desc">Person following on the Toyota HSR</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">4</div>
+            <div class="highlight-title">Publications</div>
+            <div class="highlight-desc">IEEE, journals and a conference</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="fade-in-section">
+      <h2 class="section-title">Work <span>experience</span></h2>
+      <div class="timeline-container">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Student Assistant</h3>
+                <span class="timeline-company">Navilan Solutions, Bonn</span>
+              </div>
+              <span class="timeline-date">Jul 2025 – Apr 2026</span>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>Built a fully offline document layout detector and OCR ensemble (DocTR, Tesseract, EasyOCR) for low-end CPUs: 90–95% accuracy on multilingual text and tables.</li>
+                <li>Shipped multithreaded C++/Qt applications (CMake) and Python services with Docker, automated tests and CI/CD quality gates.</li>
+                <li>Fine-tuned YOLOv11 on synthetic invoice images for document-field detection.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Research Assistant</h3>
+                <span class="timeline-company">Hochschule Bonn-Rhein-Sieg</span>
+              </div>
+              <span class="timeline-date">Oct 2024 – Apr 2025</span>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>Built CUDA-accelerated 3D point cloud segmentation for UAV LiDAR data in C++ and Python (PyTorch, Open3D) on embedded Linux / GPU hardware.</li>
+                <li>Trained PointNet / PointNet++ on geometric pseudo-labels: 0.80 validation mIoU (preliminary, against pseudo-labels). Registered field annotations to LiDAR with RANSAC + ICP at 98.8% inliers (0.11 m RMS).</li>
+                <li>Root-caused sensor timing jitter and measurement anomalies.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Robotics Engineer, Technical Associate &amp; Centre Manager</h3>
+                <span class="timeline-company">Sakar Robotics / HunarPro Hub, Pune</span>
+              </div>
+              <span class="timeline-date">May 2021 – May 2023</span>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>Integrated LiDAR, IMU and encoders, coordinate frames and ROS / ROS 2 navigation on autonomous robots: contributed to 7 platforms, 2 delivered end-to-end.</li>
+                <li>Scrum Master for a 10-member engineering team; owned hardware commissioning and configuration management.</li>
+                <li>Turned Fusion 360 / Inventor assemblies into collision meshes and simulation-ready URDF models; built object detection with YOLO and TensorFlow.</li>
+                <li>Mentored robotics teams and supported IndiaSkills Mobile Robotics training.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Lead Researcher / Hardware Development Researcher</h3>
+                <span class="timeline-company">LearnByResearch, remote</span>
+              </div>
+              <span class="timeline-date">May 2021 – Dec 2021</span>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>Designed and analysed a 3-DOF picking manipulator in SolidWorks and CATIA.</li>
+                <li>Built a low-cost LiDAR scanner and SLAM workflow for indoor mapping; both published (see Publications).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Robotics System Intern</h3>
+                <span class="timeline-company">SSIG Manufacturing Advancements, Pune</span>
+              </div>
+              <span class="timeline-date">May 2019 – Jul 2019</span>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>Programmed ABB IRB1320 robots in RAPID / RobotStudio for pick-and-place sequences.</li>
+                <li>Calibrated tool centre points and integrated industrial I/O with PLC monitoring.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="fade-in-section">
+      <h2 class="section-title">Selected <span>projects</span></h2>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ros2">ROS 2</button>
+        <button class="filter-btn" data-filter="control">Control &amp; planning</button>
+        <button class="filter-btn" data-filter="perception">Perception &amp; ML</button>
+        <button class="filter-btn" data-filter="simulation">Simulation</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card" data-tags="ros2 control simulation">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">Master thesis: grasping while driving (MPC + TSID)</h3>
+            <span class="project-date">Apr 2026 – present</span>
+            <div class="project-desc">
+              <ul>
+                <li>Couples a visibility-aware MPC planner with a high-frequency TSID controller, so the robot grasps without stopping first: about 12 s to grasp.</li>
+                <li>Asynchronous ROS 2 bridge and adapters in C++17 for trajectory interpolation, execution and real-time rigid-body dynamics checks.</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">C++17</span>
+              <span class="project-tag">ROS 2</span>
+              <span class="project-tag">MPC</span>
+              <span class="project-tag">TSID</span>
+              <span class="project-tag">MuJoCo</span>
+            </div>
+            <a href="https://github.com/ItsShriks/steve_ros2_ws" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/steve_ros2_ws</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-tags="ros2 simulation">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">Steve: mobile manipulator integration &amp; navigation</h3>
+            <span class="project-date">Mar 2026 – present · Humanoid Robots Lab, Uni Bonn</span>
+            <div class="project-desc">
+              <ul>
+                <li>Integrated the omnidirectional base, UR5e, gripper, dual LiDARs, cameras and IMU over serial and CANopen into one ROS 2 stack with hands-off start and a drive watchdog.</li>
+                <li>Nav2 with SLAM Toolbox / AMCL, 3D RTAB-Map and a custom EKF fusing LiDAR, IMU and encoders. The same code runs in Gazebo, MuJoCo and on the real robot.</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">ROS 2</span>
+              <span class="project-tag">Nav2</span>
+              <span class="project-tag">SLAM</span>
+              <span class="project-tag">EKF</span>
+              <span class="project-tag">Gazebo</span>
+            </div>
+            <a href="https://github.com/ItsShriks/steve_ros2_ws" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/steve_ros2_ws</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-tags="control simulation">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">Steve: whole-body control &amp; active perception</h3>
+            <span class="project-date">Humanoid Robots Lab, Uni Bonn</span>
+            <div class="project-desc">
+              <ul>
+                <li>9-DOF strict task hierarchy (end effector, base, posture) on the exact whole-body Jacobian: 0.01 cm RMS error while the base orbits, against 0.55 cm for a weighted QP, at 10–13 ms per solve.</li>
+                <li>On the real UR5e: velocity commands tracked a figure-8 at 0.12 cm RMS; marker-free eye-in-hand calibration at 0.17 cm RMS. A visibility task kept the camera on the object 100% of the time, against 29% without it (simulation).</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">QP</span>
+              <span class="project-tag">MPC</span>
+              <span class="project-tag">VGN</span>
+            </div>
+            <a href="https://github.com/ItsShriks/steve_wbc" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/steve_wbc</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-tags="ros2 perception">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">b-it bots @Home (RoboCup@Home)</h3>
+            <span class="project-date">Oct 2024 – present · official team member</span>
+            <div class="project-desc">
+              <ul>
+                <li>Person following and real-time pointing detection on the Toyota HSR with ROS 2, OpenCV and MediaPipe: 75% tracking success. The team completed "Help Me Carry" at RoboCup German Open 2025.</li>
+                <li>Calibrated RGB-D, LiDAR and odometry; hardware adapters in C++17 and Python with Docker deployments.</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">ROS 2</span>
+              <span class="project-tag">C++17</span>
+              <span class="project-tag">OpenCV</span>
+              <span class="project-tag">Toyota HSR</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-tags="perception">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">JungleLook: label-free LiDAR forest segmentation</h3>
+            <span class="project-date">Oct 2024 – Sep 2026</span>
+            <div class="project-desc">
+              <ul>
+                <li>Turns unlabelled UAV LiDAR clouds into labelled clouds and a tree-stump inventory, with PointNet / PointNet++ written from scratch in PyTorch.</li>
+                <li>0.80 validation mIoU (preliminary, against pseudo-labels); packaged as a library with a CLI, Docker, CI and tests.</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">PyTorch</span>
+              <span class="project-tag">Open3D</span>
+              <span class="project-tag">RANSAC / ICP</span>
+            </div>
+            <a href="https://github.com/ItsShriks/JungleLook" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/JungleLook</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-tags="simulation">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">Collective (swarm) robotics</h3>
+            <span class="project-date">Apr 2025 – Jun 2025 · M.Sc. course, team of 2</span>
+            <div class="project-desc">
+              <ul>
+                <li>Behaviour-based controllers in ARGoS: collision avoidance, wall following, coverage and swarm aggregation.</li>
+                <li>Python models of synchronisation, collective decision-making and foraging.</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">ARGoS (C++)</span>
+              <span class="project-tag">Python</span>
+            </div>
+            <a href="https://github.com/ItsShriks/Collective_Robotics" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/Collective_Robotics</a>
+          </div>
+        </div>
+
+        <div class="project-card" data-tags="ros2">
+          <div class="project-header-icon"></div>
+          <div class="project-content">
+            <h3 class="project-title">Behaviour trees &amp; state machines for robot safety</h3>
+            <span class="project-date">Nov 2023 · M.Sc. course</span>
+            <div class="project-desc">
+              <ul>
+                <li>Safety monitoring for a mobile robot (low battery, collision avoidance), built as a SMACH state machine and as a py_trees behaviour tree in one ROS 2 package.</li>
+              </ul>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag">ROS 2</span>
+              <span class="project-tag">py_trees</span>
+              <span class="project-tag">SMACH</span>
+            </div>
+            <a href="https://github.com/ItsShriks/AST-Assignments" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/AST-Assignments</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Media: put files in media/ with these names (or change src).
+         A card hides itself if its file is missing.
+         For YouTube, replace the <video> with:
+         <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+    <section id="media" class="fade-in-section">
+      <h2 class="section-title">Videos &amp; <span>media</span></h2>
+      <div class="media-grid">
+        <figure class="media-card">
+          <video src="media/steve_grasp.mp4" controls muted playsinline preload="metadata"></video>
+          <figcaption>Steve grasping on the real robot</figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="media/steve_wbc_figure8.mp4" controls muted playsinline preload="metadata"></video>
+          <figcaption>Whole-body controller: figure-8 while the base moves</figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="media/steve_navigation.mp4" controls muted playsinline preload="metadata"></video>
+          <figcaption>Steve navigation and mapping</figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="media/hsr_person_following.mp4" controls muted playsinline preload="metadata"></video>
+          <figcaption>Toyota HSR person following (b-it bots @Home)</figcaption>
+        </figure>
+        <figure class="media-card">
+          <img src="media/robocup_2025.jpg" alt="b-it bots team at RoboCup German Open 2025">
+          <figcaption>RoboCup German Open 2025</figcaption>
+        </figure>
+        <figure class="media-card">
+          <img src="media/sakar_platform.jpg" alt="Autonomous robot platform at Sakar Robotics">
+          <figcaption>Autonomous platform, Sakar Robotics</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="fade-in-section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-category">
+          <h3 class="skills-cat-title"><i data-lucide="bot"></i> Robotics</h3>
+          <div class="skills-badges">
+            <span class="skill-badge">ROS 2 (Humble)</span>
+            <span class="skill-badge">ROS Noetic</span>
+            <span class="skill-badge">Nav2</span>
+            <span class="skill-badge">SLAM Toolbox / RTAB-Map</span>
+            <span class="skill-badge">EKF</span>
+            <span class="skill-badge">MoveIt 2</span>
+            <span class="skill-badge">Whole-body control</span>
+            <span class="skill-badge">MPC / TSID</span>
+            <span class="skill-badge">Behaviour trees / SMACH</span>
+            <span class="skill-badge">Gazebo</span>
+            <span class="skill-badge">MuJoCo</span>
+            <span class="skill-badge">Isaac Sim</span>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3 class="skills-cat-title"><i data-lucide="eye"></i> Perception &amp; ML</h3>
+          <div class="skills-badges">
+            <span class="skill-badge">OpenCV</span>
+            <span class="skill-badge">Open3D</span>
+            <span class="skill-badge">RANSAC / ICP</span>
+            <span class="skill-badge">YOLO</span>
+            <span class="skill-badge">MediaPipe</span>
+            <span class="skill-badge">PyTorch</span>
+            <span class="skill-badge">PointNet / PointNet++</span>
+            <span class="skill-badge">CUDA</span>
+            <span class="skill-badge">Sensor fusion</span>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3 class="skills-cat-title"><i data-lucide="code-xml"></i> Software &amp; hardware</h3>
+          <div class="skills-badges">
+            <span class="skill-badge">Modern C++ (17 / 20)</span>
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">CMake</span>
+            <span class="skill-badge">Docker</span>
+            <span class="skill-badge">Git / CI/CD</span>
+            <span class="skill-badge">Qt</span>
+            <span class="skill-badge">Serial (UART, RS-232 / RS-485)</span>
+            <span class="skill-badge">CANopen</span>
+            <span class="skill-badge">NVIDIA Jetson</span>
+            <span class="skill-badge">KiCad</span>
+            <span class="skill-badge">UR5e / ABB RAPID</span>
+          </div>
+        </div>
+      </div>
+      <div class="skills-detail">
+        <h4 class="skills-detail-title">Languages</h4>
+        <div class="skills-badges">
+          <span class="skill-badge">English (C2)</span>
+          <span class="skill-badge">German (B2)</span>
+          <span class="skill-badge">Hindi (native)</span>
+          <span class="skill-badge">Marathi (native)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="fade-in-section">
+      <h2 class="section-title">Publications</h2>
+      <div class="publications-list">
+        <div class="pub-card">
+          <div class="pub-info">
+            <h3 class="pub-title">"Techniques in Improving Quality and Speed of 3D Printing"</h3>
+            <span class="pub-journal">IJRTI, International Journal for Research Trends and Innovation, April 2023</span>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-info">
+            <h3 class="pub-title">"Design and Analysis of Strawberry-Picking Industrial Robotic Arm"</h3>
+            <span class="pub-journal">IEEE, December 2022</span>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-info">
+            <h3 class="pub-title">"Waste Management Robotic Arm using MATLAB and Raspberry Pi"</h3>
+            <span class="pub-journal">NCETIR, National Conference on Emerging Technologies in Interdisciplinary Research, June 2022</span>
+          </div>
+        </div>
+        <div class="pub-card">
+          <div class="pub-info">
+            <h3 class="pub-title">"Development of Low-Cost LiDAR Scanner for Indoor Mapping"</h3>
+            <span class="pub-journal">IJISET, International Journal of Innovative Science, Engineering &amp; Technology, December 2021</span>
+          </div>
+        </div>
+      </div>
+      <p class="contact-desc" style="margin-top:1rem">
+        Full list on <a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="fade-in-section">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div>
+            <p class="contact-desc">
+              I am looking for full-time robotics roles from January 2027, in integration, navigation, control or perception. Email is the best way to reach me.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Bonn, Germany (open to relocation)</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value"><a href="mailto:nakhyeshrikar@icloud.com">nakhyeshrikar@icloud.com</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/itshriks/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="https://github.com/ItsShriks" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en" target="_blank" rel="noopener" class="social-icon" aria-label="Google Scholar"><i data-lucide="graduation-cap"></i></a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="form-name" class="form-label">Name</label>
+            <input type="text" id="form-name" class="form-input" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="form-email" class="form-label">Email</label>
+            <input type="email" id="form-email" class="form-input" placeholder="Your email address" required>
+          </div>
+          <div class="form-group">
+            <label for="form-subject" class="form-label">Subject</label>
+            <input type="text" id="form-subject" class="form-input" placeholder="Subject" required>
+          </div>
+          <div class="form-group">
+            <label for="form-message" class="form-label">Message</label>
+            <textarea id="form-message" class="form-input" placeholder="Your message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            Open in my email app
+            <i data-lucide="send" size="18"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-copy"><span>&copy; 2026 Shrikar Nakhye</span></div>
+    <div class="footer-links">
+      <a href="#about" class="footer-link">About</a>
+      <a href="#experience" class="footer-link">Experience</a>
+      <a href="#projects" class="footer-link">Projects</a>
+      <a href="https://github.com/ItsShriks" class="footer-link" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if (window.lucide) lucide.createIcons();
+    // Hide media cards whose file is missing; hide the section if none are left.
+    const mediaSection = document.getElementById('media');
+    const hideCard = (el) => {
+      el.closest('.media-card').remove();
+      if (!mediaSection.querySelector('.media-card')) mediaSection.remove();
+    };
+    document.querySelectorAll('.media-card video, .media-card img').forEach((el) => {
+      el.addEventListener('error', () => hideCard(el), { once: true });
+      if (el.tagName === 'IMG' && el.complete && el.naturalWidth === 0) hideCard(el);
+    });
+  </script>
+</body>
+</html>
