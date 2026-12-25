@@ -2,598 +2,256 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shrikar Nakhye, robotics engineer. ROS 2 integration, navigation and SLAM, whole-body control and perception on real robots.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Domestic robotics by Shrikar Nakhye: robots that find their way around a home, understand people and pick things up.">
   <meta name="author" content="Shrikar Nakhye">
-  <title>Shrikar Nakhye | Robotics Engineer</title>
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <title>Shrikar Nakhye</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="header">
-    <a href="#" class="logo">SHRIKAR<span class="logo-dot"></span></a>
-    <nav class="nav-links">
-      <a href="#about" class="nav-link">About</a>
-      <a href="#experience" class="nav-link">Experience</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#media" class="nav-link">Media</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#publications" class="nav-link">Publications</a>
-      <a href="#contact" class="nav-link">Contact</a>
+  <header class="bar">
+    <nav class="bar-inner" aria-label="Main">
+      <a class="bar-name" href="#top">Shrikar Nakhye</a>
+      <div class="bar-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#papers">Papers</a>
+        <a href="#contact">Contact</a>
+      </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
-    <!-- Hero -->
-    <section id="hero" class="hero">
-      <div class="hero-content">
-        <div class="hero-subtitle">
-          <i data-lucide="cpu" class="hero-badge-icon"></i>
-          Robotics engineer, Bonn, Germany
-        </div>
-        <h1 class="hero-title">
-          Hi, I'm
-          <span class="hero-name">Shrikar Nakhye</span>
-        </h1>
-        <div class="hero-typing">
-          <span id="typing-text"></span><span class="cursor">|</span>
-        </div>
-        <p class="hero-desc">
-          I build and integrate ROS 2 software on real robots: sensor and actuator bring-up, navigation and SLAM, whole-body control and perception. 4+ years in robotics, including 2 years full time in industry. M.Sc. Autonomous Systems at H-BRS, finishing February 2027.
+    <section class="hero" id="top">
+      <h1>I build robots that help around the&nbsp;house.</h1>
+      <p class="lede">I'm Shrikar, and I work on domestic robotics: robots that find their way around a home, understand what you point at and pick things up.</p>
+
+      <div class="pair wide-left">
+        <figure>
+          <div class="media" style="aspect-ratio: 1120 / 672">
+            <video style="transform: scale(1.04)" src="media/nav-sim.mp4" poster="media/nav-sim.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="A robot driving through a simulated furnished apartment"></video>
+          </div>
+          <figcaption>Robot Butler crossing a simulated apartment. 8× speed.</figcaption>
+        </figure>
+        <figure>
+          <div class="media" style="aspect-ratio: 860 / 1032">
+            <video src="media/steve-real.mp4" poster="media/steve-real.jpg" width="860" height="1032" muted loop playsinline controls preload="none" aria-label="The real robot, a wheeled base with a UR5e arm, moving in the lab"></video>
+          </div>
+          <figcaption>Steve in the lab. Sped up.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div id="work">
+
+      <section class="project" id="butler">
+        <header class="project-head">
+          <h2>Robot Butler finds its way around a home</h2>
+          <p>A student lab project by a team of three. The robot maps a simulated apartment, works out where it is and drives to a goal around the furniture, using Nav2, SLAM Toolbox and AMCL.</p>
+        </header>
+        <figure>
+          <div class="media" style="aspect-ratio: 1440 / 648">
+            <video src="media/nav-map.mp4" poster="media/nav-map.jpg" width="1440" height="648" muted loop playsinline controls preload="none" aria-label="Navigation map with obstacle zones in cyan as the robot drives through it"></video>
+          </div>
+          <figcaption>What the robot knows: cyan and magenta mark the space it keeps away from. 8× speed.</figcaption>
+        </figure>
+        <p class="links">
+          <a href="https://github.com/ItsShriks/steve_navigation">Code on GitHub</a>
+          <button class="watch" type="button" data-youtube="AQ3ABNLKbD4" data-title="Robot Butler in a simulated apartment" hidden>Watch the full video</button>
         </p>
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">
-            View my work
-            <i data-lucide="arrow-right" size="18"></i>
-          </a>
-          <a href="#contact" class="btn btn-secondary">
-            Get in touch
-            <i data-lucide="mail" size="18"></i>
-          </a>
-        </div>
-      </div>
+      </section>
 
-      <div class="hero-image-container">
-        <div class="hero-frame">
-          <img src="images/Self_Pic.jpg" alt="Shrikar Nakhye" class="hero-img">
-          <div class="hero-badge">
-            <i data-lucide="award" class="hero-badge-icon"></i>
-            <div class="hero-badge-text">
-              <h4>RoboCup German Open 2025</h4>
-              <p>b-it bots @Home</p>
-            </div>
+      <section class="project" id="home">
+        <header class="project-head">
+          <h2>Point at it, and the robot knows which one you mean</h2>
+          <p>For the b-it-bots RoboCup@Home team I wrote pointing detection and person following for the Toyota HSR. It extends a line from your hand and checks which object it hits. The team completed the "Help Me Carry" task at RoboCup German Open 2025.</p>
+        </header>
+        <figure>
+          <div class="media" style="aspect-ratio: 16 / 9">
+            <video src="media/pointing.mp4" poster="media/pointing.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A person points at two bottles in turn and the chosen bottle's box turns green"></video>
           </div>
+          <figcaption>The red line follows the hand. The bottle it points at turns green. Sped up.</figcaption>
+        </figure>
+        <figure class="narrow">
+          <div class="media" style="aspect-ratio: 651 / 367"><img src="media/hsr.jpg" width="651" height="367" loading="lazy" alt="Toyota HSR home robot holding a blue mug beside a table"></div>
+          <figcaption>The Toyota HSR in our lab.</figcaption>
+        </figure>
+      </section>
+
+      <section class="project" id="steve">
+        <header class="project-head">
+          <h2>Steve reaches while it rolls</h2>
+          <p>A robot that fetches things at home needs wheels and an arm. Most drive, stop, settle and only then reach. My master thesis couples a planner that keeps the object in view with a whole-body controller, so Steve can keep rolling while the arm works. I'm the main developer of its ROS&nbsp;2 software at the Humanoid Robots Lab, University of Bonn.</p>
+        </header>
+
+        <div class="demo" hidden>
+          <div class="demo-copy">
+            <h3>Drag the base</h3>
+            <p>The arm makes up for whatever the base does, and the gripper stays on the green path. Throw the base and it keeps rolling.</p>
+            <p class="small">A two-link sketch of the idea, seen from above. The real controller solves for nine joints at once.</p>
+          </div>
+          <svg id="demo" viewBox="0 0 640 480" role="group" aria-label="Interactive sketch of a robot arm on a moving base">
+            <rect class="d-table" x="215" y="172" width="210" height="136" rx="14"/>
+            <path class="d-path" id="d-path"/>
+            <g id="d-base" class="d-base" tabindex="0" role="slider" aria-label="Robot base position around the table" aria-valuemin="0" aria-valuemax="359" aria-valuenow="150">
+              <circle class="d-hit" r="58"/>
+              <rect class="d-wheel" x="-36" y="-39" width="18" height="10" rx="4"/><rect class="d-wheel" x="18" y="-39" width="18" height="10" rx="4"/>
+              <rect class="d-wheel" x="-36" y="29" width="18" height="10" rx="4"/><rect class="d-wheel" x="18" y="29" width="18" height="10" rx="4"/>
+              <rect class="d-body" x="-40" y="-32" width="80" height="64" rx="14"/>
+            </g>
+            <g class="d-arm">
+              <line id="d-l1" class="d-link"/><line id="d-l2" class="d-link"/>
+              <circle id="d-j0" class="d-joint" r="13"/><circle id="d-j1" class="d-joint" r="11"/>
+              <circle id="d-ee" class="d-ee" r="9"/>
+            </g>
+          </svg>
         </div>
+
+        <dl class="facts">
+          <div><dt>0.01&nbsp;cm</dt><dd>average gripper error in a simulated check while the base circles the table. My earlier controller managed 0.55&nbsp;cm.</dd></div>
+          <div><dt>0.12&nbsp;cm</dt><dd>average error on the real UR5e arm, tracing a small figure-8.</dd></div>
+          <div><dt>100%</dt><dd>of the time with the object in camera view in simulation. Without the visibility task it was 29%.</dd></div>
+        </dl>
+
+        <div class="pair wide-right">
+          <figure>
+            <div class="media" style="aspect-ratio: 860 / 1032">
+              <video src="media/wbc-table.mp4" poster="media/wbc-table.jpg" width="860" height="1032" muted loop playsinline controls preload="none" aria-label="Simulated mobile manipulator following a green figure-8 on a table"></video>
+            </div>
+            <figcaption>In simulation, the gripper follows a figure-8 on the table. Sped up.</figcaption>
+          </figure>
+          <figure>
+            <div class="media" style="aspect-ratio: 4 / 3">
+              <video src="media/wbc-vertical.mp4" poster="media/wbc-vertical.jpg" width="1120" height="840" muted loop playsinline controls preload="none" aria-label="Simulated robot tracing an upright blue figure-8 with base and arm together"></video>
+            </div>
+            <figcaption>An upright figure-8 in MuJoCo. The base handles the sideways motion and the arm handles the height. Sped up.</figcaption>
+          </figure>
+        </div>
+        <p class="links">
+          <a href="https://github.com/ItsShriks/steve_ros2_ws">Code on GitHub</a>
+          <button class="watch" type="button" data-youtube="YJmi7XO8p8U" data-title="Steve grasping a ball" hidden>Watch it grasp a ball</button>
+          <button class="watch" type="button" data-youtube="n_LfyVJ9ZLI" data-title="Steve grasping a moving ball" hidden>Watch it grasp a moving ball</button>
+        </p>
+      </section>
+
+      <section class="project" id="sakar">
+        <header class="project-head">
+          <h2>Robots built from the wheels up, in Pune</h2>
+          <p>At Sakar Robotics I worked on seven autonomous robots and saw two of them through from start to delivery. The healthcare assistant below was tried out in a small local clinic, wearing a motorcycle helmet for a head.</p>
+        </header>
+        <div class="mosaic">
+          <figure class="tall">
+            <div class="media">
+              <video src="media/clinic-robot.mp4" poster="media/clinic-robot.jpg" width="780" height="1040" muted loop playsinline controls preload="none" aria-label="A prototype robot with a helmet for a head rolls forward carrying a tray of cups"></video>
+            </div>
+            <figcaption>The clinic prototype delivering cups.</figcaption>
+          </figure>
+          <figure>
+            <div class="media"><img src="media/mecanum.jpg" width="1400" height="788" loading="lazy" alt="Blue and red robot base with yellow mecanum wheels and a laser scanner on a workbench"></div>
+            <figcaption>A mecanum-wheel base with its laser scanner.</figcaption>
+          </figure>
+        </div>
+        <p class="links"><button class="watch" type="button" data-youtube="" data-title="Sakar Robotics" hidden>Watch the full video</button></p>
+      </section>
+
+      <section class="project" id="junglelook">
+        <header class="project-head">
+          <h2>JungleLook reads a forest from the air</h2>
+          <p>A drone's laser scanner returns millions of unlabelled points. JungleLook sorts them into ground, tree stumps and everything else, without anyone labelling them by hand. I wrote the PointNet and PointNet++ networks from scratch in PyTorch.</p>
+        </header>
+        <div class="pair">
+          <figure>
+            <div class="media paper" style="aspect-ratio: 5 / 3"><img src="media/cloud-raw.jpg" width="1438" height="796" loading="lazy" alt="Raw laser scan of a clearing, points in blue and green"></div>
+            <figcaption>The scan as it arrives.</figcaption>
+          </figure>
+          <figure>
+            <div class="media paper" style="aspect-ratio: 5 / 3"><img src="media/cloud-clustered.jpg" width="1440" height="864" loading="lazy" alt="A section of the scan grouped into coloured clusters"></div>
+            <figcaption>A section of a scan, grouped into clusters.</figcaption>
+          </figure>
+        </div>
+        <p class="links"><a href="https://github.com/ItsShriks/JungleLook">Code on GitHub</a></p>
+      </section>
+
+      <section class="more" aria-labelledby="more-h">
+        <h2 id="more-h">More on GitHub</h2>
+        <ul class="rows">
+          <li><a href="https://github.com/ItsShriks/steve_hardware_bringup"><strong>Steve hardware bring-up</strong><span>Starts the whole robot at power-on, and a doctor script that explains what is wrong when it doesn't.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/Padh_Lo"><strong>Padh_Lo</strong><span>Reads invoices offline, trained on invoices it generates itself.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/RoboCompanion"><strong>RoboCompanion</strong><span>Follows a person using a depth camera and pose estimation.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/Collective_Robotics"><strong>Collective Robotics</strong><span>Swarms that gather, forage and make decisions together. Team of two.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/HCIR---Human-centered-Interaction-in-Robotics"><strong>Pepper</strong><span>A simulated Pepper robot that recognises you, says hello and helps you pick a course.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/PrithviVision"><strong>PrithviVision</strong><span>Finds shadow-casting objects in aerial photos of Bonn.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/RoboGrasp"><strong>RoboGrasp</strong><span>Recognises an object first, then chooses how to grasp it.</span></a></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="about" id="about">
+      <img src="images/portrait.jpg" width="640" height="853" loading="lazy" alt="Portrait of Shrikar Nakhye">
+      <div>
+        <h2>About</h2>
+        <p>I study Autonomous Systems at Hochschule Bonn-Rhein-Sieg in Bonn, after a degree in mechatronics in Pune. Away from robots I play chess and travel.</p>
+        <ol class="path">
+          <li><span class="when">2026</span><span>Master thesis on Steve, with the Humanoid Robots Lab, University of Bonn</span></li>
+          <li><span class="when">2025–26</span><span>Offline document reading at Navilan Solutions, Bonn</span></li>
+          <li><span class="when">2024–25</span><span>Forest point clouds at Hochschule Bonn-Rhein-Sieg</span></li>
+          <li><span class="when">2024</span><span>Joined the b-it-bots RoboCup@Home team</span></li>
+          <li><span class="when">2021–23</span><span>Autonomous robots at Sakar Robotics, Pune</span></li>
+          <li><span class="when">2021</span><span>Picking arm and laser scanner research at LearnByResearch</span></li>
+          <li><span class="when">2019</span><span>First industrial robots, ABB arms at SSIG, Pune</span></li>
+        </ol>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="fade-in-section">
-      <h2 class="section-title">About <span>me</span></h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I am the main developer of the ROS 2 stack for Steve, a mobile manipulator at the Humanoid Robots Lab of the University of Bonn. Its base, UR5e arm, gripper, LiDARs, cameras and IMU come up hands-off at power-on, and the same code runs in Gazebo, MuJoCo and on the real robot.
-          </p>
-          <p>
-            My master thesis lets the robot grasp while it keeps driving, by coupling a visibility-aware MPC planner with a TSID controller. Before my master's I spent two years at Sakar Robotics in Pune, integrating sensors and ROS navigation on autonomous robots and running the team's Scrum process.
-          </p>
-          <p>
-            I am available full time from January 2027 and open to relocating.
-          </p>
-        </div>
-
-        <div class="about-highlights">
-          <div class="highlight-card">
-            <div class="highlight-num">7</div>
-            <div class="highlight-title">Autonomous platforms</div>
-            <div class="highlight-desc">Contributed at Sakar Robotics, 2 delivered end-to-end</div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-num">0.01&nbsp;cm</div>
-            <div class="highlight-title">End-effector error</div>
-            <div class="highlight-desc">RMS, 9-DOF whole-body controller while the base moves</div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-num">75%</div>
-            <div class="highlight-title">Tracking success</div>
-            <div class="highlight-desc">Person following on the Toyota HSR</div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-num">4</div>
-            <div class="highlight-title">Publications</div>
-            <div class="highlight-desc">IEEE, journals and a conference</div>
-          </div>
-        </div>
+    <section class="papers" id="papers">
+      <h2>Papers</h2>
+      <div class="pair">
+        <figure>
+          <div class="media" style="aspect-ratio: 4 / 3"><img style="object-position: 50% 12%" src="media/lidar-scanner.jpg" width="800" height="888" loading="lazy" alt="Small black laser scanner on a pan-tilt mount"></div>
+          <figcaption>The low-cost LiDAR scanner.</figcaption>
+        </figure>
+        <figure>
+          <div class="media" style="aspect-ratio: 4 / 3"><img src="media/waste-arm.jpg" width="900" height="1200" loading="lazy" alt="White robotic arm picking up crumpled paper"></div>
+          <figcaption>The waste-sorting arm picking up paper.</figcaption>
+        </figure>
       </div>
+      <ul class="rows plain">
+        <li><strong>Techniques in Improving Quality and Speed of 3D Printing</strong><span>IJRTI, 2023</span></li>
+        <li><strong>Design and Analysis of Strawberry-Picking Industrial Robotic Arm</strong><span>IEEE, 2022</span></li>
+        <li><strong>Waste Management Robotic Arm using MATLAB and Raspberry Pi</strong><span>NCETIR, 2022</span></li>
+        <li><strong>Development of Low-Cost LiDAR Scanner for Indoor Mapping</strong><span>IJISET, 2021</span></li>
+      </ul>
+      <p class="links"><a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en">Google Scholar</a></p>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="fade-in-section">
-      <h2 class="section-title">Work <span>experience</span></h2>
-      <div class="timeline-container">
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Student Assistant</h3>
-                <span class="timeline-company">Navilan Solutions, Bonn</span>
-              </div>
-              <span class="timeline-date">Jul 2025 – Apr 2026</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Built a fully offline document layout detector and OCR ensemble (DocTR, Tesseract, EasyOCR) for low-end CPUs: 90–95% accuracy on multilingual text and tables.</li>
-                <li>Shipped multithreaded C++/Qt applications (CMake) and Python services with Docker, automated tests and CI/CD quality gates.</li>
-                <li>Fine-tuned YOLOv11 on synthetic invoice images for document-field detection.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Research Assistant</h3>
-                <span class="timeline-company">Hochschule Bonn-Rhein-Sieg</span>
-              </div>
-              <span class="timeline-date">Oct 2024 – Apr 2025</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Built CUDA-accelerated 3D point cloud segmentation for UAV LiDAR data in C++ and Python (PyTorch, Open3D) on embedded Linux / GPU hardware.</li>
-                <li>Trained PointNet / PointNet++ on geometric pseudo-labels: 0.80 validation mIoU (preliminary, against pseudo-labels). Registered field annotations to LiDAR with RANSAC + ICP at 98.8% inliers (0.11 m RMS).</li>
-                <li>Root-caused sensor timing jitter and measurement anomalies.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Robotics Engineer, Technical Associate &amp; Centre Manager</h3>
-                <span class="timeline-company">Sakar Robotics / HunarPro Hub, Pune</span>
-              </div>
-              <span class="timeline-date">May 2021 – May 2023</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Integrated LiDAR, IMU and encoders, coordinate frames and ROS / ROS 2 navigation on autonomous robots: contributed to 7 platforms, 2 delivered end-to-end.</li>
-                <li>Scrum Master for a 10-member engineering team; owned hardware commissioning and configuration management.</li>
-                <li>Turned Fusion 360 / Inventor assemblies into collision meshes and simulation-ready URDF models; built object detection with YOLO and TensorFlow.</li>
-                <li>Mentored robotics teams and supported IndiaSkills Mobile Robotics training.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Lead Researcher / Hardware Development Researcher</h3>
-                <span class="timeline-company">LearnByResearch, remote</span>
-              </div>
-              <span class="timeline-date">May 2021 – Dec 2021</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Designed and analysed a 3-DOF picking manipulator in SolidWorks and CATIA.</li>
-                <li>Built a low-cost LiDAR scanner and SLAM workflow for indoor mapping; both published (see Publications).</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-role">Robotics System Intern</h3>
-                <span class="timeline-company">SSIG Manufacturing Advancements, Pune</span>
-              </div>
-              <span class="timeline-date">May 2019 – Jul 2019</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Programmed ABB IRB1320 robots in RAPID / RobotStudio for pick-and-place sequences.</li>
-                <li>Calibrated tool centre points and integrated industrial I/O with PLC monitoring.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="fade-in-section">
-      <h2 class="section-title">Selected <span>projects</span></h2>
-
-      <div class="projects-filter">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="ros2">ROS 2</button>
-        <button class="filter-btn" data-filter="control">Control &amp; planning</button>
-        <button class="filter-btn" data-filter="perception">Perception &amp; ML</button>
-        <button class="filter-btn" data-filter="simulation">Simulation</button>
-      </div>
-
-      <div class="projects-grid">
-
-        <div class="project-card" data-tags="ros2 control simulation">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">Master thesis: grasping while driving (MPC + TSID)</h3>
-            <span class="project-date">Apr 2026 – present</span>
-            <div class="project-desc">
-              <ul>
-                <li>Couples a visibility-aware MPC planner with a high-frequency TSID controller, so the robot grasps without stopping first: about 12 s to grasp.</li>
-                <li>Asynchronous ROS 2 bridge and adapters in C++17 for trajectory interpolation, execution and real-time rigid-body dynamics checks.</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">C++17</span>
-              <span class="project-tag">ROS 2</span>
-              <span class="project-tag">MPC</span>
-              <span class="project-tag">TSID</span>
-              <span class="project-tag">MuJoCo</span>
-            </div>
-            <a href="https://github.com/ItsShriks/steve_ros2_ws" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/steve_ros2_ws</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-tags="ros2 simulation">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">Steve: mobile manipulator integration &amp; navigation</h3>
-            <span class="project-date">Mar 2026 – present · Humanoid Robots Lab, Uni Bonn</span>
-            <div class="project-desc">
-              <ul>
-                <li>Integrated the omnidirectional base, UR5e, gripper, dual LiDARs, cameras and IMU over serial and CANopen into one ROS 2 stack with hands-off start and a drive watchdog.</li>
-                <li>Nav2 with SLAM Toolbox / AMCL, 3D RTAB-Map and a custom EKF fusing LiDAR, IMU and encoders. The same code runs in Gazebo, MuJoCo and on the real robot.</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">ROS 2</span>
-              <span class="project-tag">Nav2</span>
-              <span class="project-tag">SLAM</span>
-              <span class="project-tag">EKF</span>
-              <span class="project-tag">Gazebo</span>
-            </div>
-            <a href="https://github.com/ItsShriks/steve_ros2_ws" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/steve_ros2_ws</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-tags="control simulation">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">Steve: whole-body control &amp; active perception</h3>
-            <span class="project-date">Humanoid Robots Lab, Uni Bonn</span>
-            <div class="project-desc">
-              <ul>
-                <li>9-DOF strict task hierarchy (end effector, base, posture) on the exact whole-body Jacobian: 0.01 cm RMS error while the base orbits, against 0.55 cm for a weighted QP, at 10–13 ms per solve.</li>
-                <li>On the real UR5e: velocity commands tracked a figure-8 at 0.12 cm RMS; marker-free eye-in-hand calibration at 0.17 cm RMS. A visibility task kept the camera on the object 100% of the time, against 29% without it (simulation).</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">Python</span>
-              <span class="project-tag">QP</span>
-              <span class="project-tag">MPC</span>
-              <span class="project-tag">VGN</span>
-            </div>
-            <a href="https://github.com/ItsShriks/steve_wbc" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/steve_wbc</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-tags="ros2 perception">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">b-it bots @Home (RoboCup@Home)</h3>
-            <span class="project-date">Oct 2024 – present · official team member</span>
-            <div class="project-desc">
-              <ul>
-                <li>Person following and real-time pointing detection on the Toyota HSR with ROS 2, OpenCV and MediaPipe: 75% tracking success. The team completed "Help Me Carry" at RoboCup German Open 2025.</li>
-                <li>Calibrated RGB-D, LiDAR and odometry; hardware adapters in C++17 and Python with Docker deployments.</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">ROS 2</span>
-              <span class="project-tag">C++17</span>
-              <span class="project-tag">OpenCV</span>
-              <span class="project-tag">Toyota HSR</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card" data-tags="perception">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">JungleLook: label-free LiDAR forest segmentation</h3>
-            <span class="project-date">Oct 2024 – Sep 2026</span>
-            <div class="project-desc">
-              <ul>
-                <li>Turns unlabelled UAV LiDAR clouds into labelled clouds and a tree-stump inventory, with PointNet / PointNet++ written from scratch in PyTorch.</li>
-                <li>0.80 validation mIoU (preliminary, against pseudo-labels); packaged as a library with a CLI, Docker, CI and tests.</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">PyTorch</span>
-              <span class="project-tag">Open3D</span>
-              <span class="project-tag">RANSAC / ICP</span>
-            </div>
-            <a href="https://github.com/ItsShriks/JungleLook" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/JungleLook</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-tags="simulation">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">Collective (swarm) robotics</h3>
-            <span class="project-date">Apr 2025 – Jun 2025 · M.Sc. course, team of 2</span>
-            <div class="project-desc">
-              <ul>
-                <li>Behaviour-based controllers in ARGoS: collision avoidance, wall following, coverage and swarm aggregation.</li>
-                <li>Python models of synchronisation, collective decision-making and foraging.</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">ARGoS (C++)</span>
-              <span class="project-tag">Python</span>
-            </div>
-            <a href="https://github.com/ItsShriks/Collective_Robotics" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/Collective_Robotics</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-tags="ros2">
-          <div class="project-header-icon"></div>
-          <div class="project-content">
-            <h3 class="project-title">Behaviour trees &amp; state machines for robot safety</h3>
-            <span class="project-date">Nov 2023 · M.Sc. course</span>
-            <div class="project-desc">
-              <ul>
-                <li>Safety monitoring for a mobile robot (low battery, collision avoidance), built as a SMACH state machine and as a py_trees behaviour tree in one ROS 2 package.</li>
-              </ul>
-            </div>
-            <div class="project-tags">
-              <span class="project-tag">ROS 2</span>
-              <span class="project-tag">py_trees</span>
-              <span class="project-tag">SMACH</span>
-            </div>
-            <a href="https://github.com/ItsShriks/AST-Assignments" target="_blank" rel="noopener" class="project-date">github.com/ItsShriks/AST-Assignments</a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Media: put files in media/ with these names (or change src).
-         A card hides itself if its file is missing.
-         For YouTube, replace the <video> with:
-         <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-    <section id="media" class="fade-in-section">
-      <h2 class="section-title">Videos &amp; <span>media</span></h2>
-      <div class="media-grid">
-        <figure class="media-card">
-          <video src="media/steve_grasp.mp4" controls muted playsinline preload="metadata"></video>
-          <figcaption>Steve grasping on the real robot</figcaption>
-        </figure>
-        <figure class="media-card">
-          <video src="media/steve_wbc_figure8.mp4" controls muted playsinline preload="metadata"></video>
-          <figcaption>Whole-body controller: figure-8 while the base moves</figcaption>
-        </figure>
-        <figure class="media-card">
-          <video src="media/steve_navigation.mp4" controls muted playsinline preload="metadata"></video>
-          <figcaption>Steve navigation and mapping</figcaption>
-        </figure>
-        <figure class="media-card">
-          <video src="media/hsr_person_following.mp4" controls muted playsinline preload="metadata"></video>
-          <figcaption>Toyota HSR person following (b-it bots @Home)</figcaption>
-        </figure>
-        <figure class="media-card">
-          <img src="media/robocup_2025.jpg" alt="b-it bots team at RoboCup German Open 2025">
-          <figcaption>RoboCup German Open 2025</figcaption>
-        </figure>
-        <figure class="media-card">
-          <img src="media/sakar_platform.jpg" alt="Autonomous robot platform at Sakar Robotics">
-          <figcaption>Autonomous platform, Sakar Robotics</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="fade-in-section">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills-grid">
-        <div class="skills-category">
-          <h3 class="skills-cat-title"><i data-lucide="bot"></i> Robotics</h3>
-          <div class="skills-badges">
-            <span class="skill-badge">ROS 2 (Humble)</span>
-            <span class="skill-badge">ROS Noetic</span>
-            <span class="skill-badge">Nav2</span>
-            <span class="skill-badge">SLAM Toolbox / RTAB-Map</span>
-            <span class="skill-badge">EKF</span>
-            <span class="skill-badge">MoveIt 2</span>
-            <span class="skill-badge">Whole-body control</span>
-            <span class="skill-badge">MPC / TSID</span>
-            <span class="skill-badge">Behaviour trees / SMACH</span>
-            <span class="skill-badge">Gazebo</span>
-            <span class="skill-badge">MuJoCo</span>
-            <span class="skill-badge">Isaac Sim</span>
-          </div>
-        </div>
-        <div class="skills-category">
-          <h3 class="skills-cat-title"><i data-lucide="eye"></i> Perception &amp; ML</h3>
-          <div class="skills-badges">
-            <span class="skill-badge">OpenCV</span>
-            <span class="skill-badge">Open3D</span>
-            <span class="skill-badge">RANSAC / ICP</span>
-            <span class="skill-badge">YOLO</span>
-            <span class="skill-badge">MediaPipe</span>
-            <span class="skill-badge">PyTorch</span>
-            <span class="skill-badge">PointNet / PointNet++</span>
-            <span class="skill-badge">CUDA</span>
-            <span class="skill-badge">Sensor fusion</span>
-          </div>
-        </div>
-        <div class="skills-category">
-          <h3 class="skills-cat-title"><i data-lucide="code-xml"></i> Software &amp; hardware</h3>
-          <div class="skills-badges">
-            <span class="skill-badge">Modern C++ (17 / 20)</span>
-            <span class="skill-badge">Python</span>
-            <span class="skill-badge">CMake</span>
-            <span class="skill-badge">Docker</span>
-            <span class="skill-badge">Git / CI/CD</span>
-            <span class="skill-badge">Qt</span>
-            <span class="skill-badge">Serial (UART, RS-232 / RS-485)</span>
-            <span class="skill-badge">CANopen</span>
-            <span class="skill-badge">NVIDIA Jetson</span>
-            <span class="skill-badge">KiCad</span>
-            <span class="skill-badge">UR5e / ABB RAPID</span>
-          </div>
-        </div>
-      </div>
-      <div class="skills-detail">
-        <h4 class="skills-detail-title">Languages</h4>
-        <div class="skills-badges">
-          <span class="skill-badge">English (C2)</span>
-          <span class="skill-badge">German (B2)</span>
-          <span class="skill-badge">Hindi (native)</span>
-          <span class="skill-badge">Marathi (native)</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Publications -->
-    <section id="publications" class="fade-in-section">
-      <h2 class="section-title">Publications</h2>
-      <div class="publications-list">
-        <div class="pub-card">
-          <div class="pub-info">
-            <h3 class="pub-title">"Techniques in Improving Quality and Speed of 3D Printing"</h3>
-            <span class="pub-journal">IJRTI, International Journal for Research Trends and Innovation, April 2023</span>
-          </div>
-        </div>
-        <div class="pub-card">
-          <div class="pub-info">
-            <h3 class="pub-title">"Design and Analysis of Strawberry-Picking Industrial Robotic Arm"</h3>
-            <span class="pub-journal">IEEE, December 2022</span>
-          </div>
-        </div>
-        <div class="pub-card">
-          <div class="pub-info">
-            <h3 class="pub-title">"Waste Management Robotic Arm using MATLAB and Raspberry Pi"</h3>
-            <span class="pub-journal">NCETIR, National Conference on Emerging Technologies in Interdisciplinary Research, June 2022</span>
-          </div>
-        </div>
-        <div class="pub-card">
-          <div class="pub-info">
-            <h3 class="pub-title">"Development of Low-Cost LiDAR Scanner for Indoor Mapping"</h3>
-            <span class="pub-journal">IJISET, International Journal of Innovative Science, Engineering &amp; Technology, December 2021</span>
-          </div>
-        </div>
-      </div>
-      <p class="contact-desc" style="margin-top:1rem">
-        Full list on <a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+    <section class="contact" id="contact">
+      <h2>Say hello</h2>
+      <p>Questions about a robot here, or building something similar? Write to me.</p>
+      <p class="links center">
+        <a class="button" href="mailto:nakhyeshrikar@icloud.com">nakhyeshrikar@icloud.com</a>
+      </p>
+      <p class="links center">
+        <a href="https://github.com/ItsShriks">GitHub</a>
+        <a href="https://www.linkedin.com/in/itshriks/">LinkedIn</a>
       </p>
     </section>
-
-    <!-- Contact -->
-    <section id="contact" class="fade-in-section">
-      <h2 class="section-title">Contact</h2>
-      <div class="contact-container">
-        <div class="contact-info">
-          <div>
-            <p class="contact-desc">
-              I am looking for full-time robotics roles from January 2027, in integration, navigation, control or perception. Email is the best way to reach me.
-            </p>
-            <div class="contact-details">
-              <div class="contact-item">
-                <div class="contact-icon"><i data-lucide="map-pin"></i></div>
-                <div>
-                  <div class="contact-label">Location</div>
-                  <div class="contact-value">Bonn, Germany (open to relocation)</div>
-                </div>
-              </div>
-              <div class="contact-item">
-                <div class="contact-icon"><i data-lucide="mail"></i></div>
-                <div>
-                  <div class="contact-label">Email</div>
-                  <div class="contact-value"><a href="mailto:nakhyeshrikar@icloud.com">nakhyeshrikar@icloud.com</a></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="social-links">
-            <a href="https://www.linkedin.com/in/itshriks/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
-            <a href="https://github.com/ItsShriks" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
-            <a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en" target="_blank" rel="noopener" class="social-icon" aria-label="Google Scholar"><i data-lucide="graduation-cap"></i></a>
-          </div>
-        </div>
-
-        <form id="contact-form" class="contact-form">
-          <div class="form-group">
-            <label for="form-name" class="form-label">Name</label>
-            <input type="text" id="form-name" class="form-input" placeholder="Your name" required>
-          </div>
-          <div class="form-group">
-            <label for="form-email" class="form-label">Email</label>
-            <input type="email" id="form-email" class="form-input" placeholder="Your email address" required>
-          </div>
-          <div class="form-group">
-            <label for="form-subject" class="form-label">Subject</label>
-            <input type="text" id="form-subject" class="form-input" placeholder="Subject" required>
-          </div>
-          <div class="form-group">
-            <label for="form-message" class="form-label">Message</label>
-            <textarea id="form-message" class="form-input" placeholder="Your message" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">
-            Open in my email app
-            <i data-lucide="send" size="18"></i>
-          </button>
-        </form>
-      </div>
-    </section>
-
   </main>
 
-  <footer class="footer">
-    <div class="footer-copy"><span>&copy; 2026 Shrikar Nakhye</span></div>
-    <div class="footer-links">
-      <a href="#about" class="footer-link">About</a>
-      <a href="#experience" class="footer-link">Experience</a>
-      <a href="#projects" class="footer-link">Projects</a>
-      <a href="https://github.com/ItsShriks" class="footer-link" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </footer>
+  <footer>© 2026 Shrikar Nakhye</footer>
+
+  <dialog id="player" aria-label="Video player">
+    <button class="player-close" type="button">Close</button>
+    <div class="player-frame"></div>
+  </dialog>
 
   <script src="script.js"></script>
-  <script>
-    if (window.lucide) lucide.createIcons();
-    // Hide media cards whose file is missing; hide the section if none are left.
-    const mediaSection = document.getElementById('media');
-    const hideCard = (el) => {
-      el.closest('.media-card').remove();
-      if (!mediaSection.querySelector('.media-card')) mediaSection.remove();
-    };
-    document.querySelectorAll('.media-card video, .media-card img').forEach((el) => {
-      el.addEventListener('error', () => hideCard(el), { once: true });
-      if (el.tagName === 'IMG' && el.complete && el.naturalWidth === 0) hideCard(el);
-    });
-  </script>
   <!-- GoatCounter visitor stats: https://itsshriks.goatcounter.com -->
-  <script data-goatcounter="https://itsshriks.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://itsshriks.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
