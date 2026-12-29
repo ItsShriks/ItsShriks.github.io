@@ -80,6 +80,7 @@ figcaption { margin-top: .8rem; font-size: .9rem; letter-spacing: .003em; color:
 /* column ratios match the clips, so both sides end level */
 .wide-left { grid-template-columns: 2fr 1fr; }
 .wide-right { grid-template-columns: 1fr 1.6fr; }
+.grasps { margin: 2rem 0 clamp(2.5rem, 5vw, 4rem); }
 
 .toggle {
   position: absolute; right: .9rem; bottom: .9rem; width: 2.75rem; height: 2.75rem; padding: 0;
@@ -177,7 +178,7 @@ footer { padding: clamp(5rem, 10vw, 8rem) 1.25rem 2.5rem; text-align: center; fo
   .facts { grid-template-columns: 1fr; gap: 1.5rem; }
   .facts dd { max-width: none; }
   .pair { gap: .75rem; }
-  #junglelook .pair, .wide-left, .wide-right { grid-template-columns: 1fr; }
+  #junglelook .pair, .even, .wide-left, .wide-right { grid-template-columns: 1fr; }
   .mosaic, .about { grid-template-columns: 1fr; }
   .mosaic figure:not(.tall) .media { flex: none; aspect-ratio: 16 / 9; }
   .about img { max-width: 14rem; }

@@ -32,7 +32,7 @@
       <h1>I build robots that help around the&nbsp;house.</h1>
       <p class="lede">I'm Shrikar, and I work on domestic robotics: robots that find their way around a home, understand what you point at and pick things up.</p>
 
-      <div class="pair wide-left">
+      <div class="pair even">
         <figure>
           <div class="media" style="aspect-ratio: 1120 / 672">
             <video style="transform: scale(1.04)" src="media/nav-sim.mp4" poster="media/nav-sim.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="A robot driving through a simulated furnished apartment"></video>
@@ -40,10 +40,10 @@
           <figcaption>Robot Butler crossing a simulated apartment. 8× speed.</figcaption>
         </figure>
         <figure>
-          <div class="media" style="aspect-ratio: 860 / 1032">
-            <video src="media/steve-real.mp4" poster="media/steve-real.jpg" width="860" height="1032" muted loop playsinline controls preload="none" aria-label="The real robot, a wheeled base with a UR5e arm, moving in the lab"></video>
+          <div class="media" style="aspect-ratio: 1120 / 672">
+            <video src="media/steve-can.mp4" poster="media/steve-can.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="The real robot, a wheeled base with a UR5e arm, drives around a table and lifts a can from among other objects"></video>
           </div>
-          <figcaption>Steve in the lab. Sped up.</figcaption>
+          <figcaption>Steve driving around a table to pick up a can. 3× speed.</figcaption>
         </figure>
       </div>
     </section>
@@ -64,6 +64,22 @@
         <p class="links">
           <a href="https://github.com/ItsShriks/steve_navigation">Code on GitHub</a>
           <button class="watch" type="button" data-youtube="AQ3ABNLKbD4" data-title="Robot Butler in a simulated apartment" hidden>Watch the full video</button>
+        </p>
+      </section>
+
+      <section class="project" id="explore">
+        <header class="project-head">
+          <h2>A real robot explores the hallways</h2>
+          <p>A university course project by a team of four. The robot plans a path around obstacles, works out where it is on a map and heads into places it hasn't mapped yet.</p>
+        </header>
+        <figure>
+          <div class="media" style="aspect-ratio: 1280 / 576"><img src="media/explore.jpg" width="1280" height="576" loading="lazy" alt="A low wheeled robot in a hallway next to the map it is building, with its planned path in green"></div>
+          <figcaption>The robot, the map it builds as it goes and the view from its camera. The green line is its planned path.</figcaption>
+        </figure>
+        <p class="links">
+          <button class="watch" type="button" data-youtube="zN3ATKQiD_Q" data-title="Path planning on the real robot" hidden>Watch it plan a path</button>
+          <button class="watch" type="button" data-youtube="NXmBG4yzAeA" data-title="Localisation on the real robot" hidden>Watch it find itself</button>
+          <button class="watch" type="button" data-youtube="VE6knOc_trA" data-title="Exploration on the real robot" hidden>Watch it explore</button>
         </p>
       </section>
 
@@ -89,6 +105,27 @@
           <h2>Steve reaches while it rolls</h2>
           <p>A robot that fetches things at home needs wheels and an arm. Most drive, stop, settle and only then reach. My master thesis couples a planner that keeps the object in view with a whole-body controller, so Steve can keep rolling while the arm works. I'm the main developer of its ROS&nbsp;2 software at the Humanoid Robots Lab, University of Bonn.</p>
         </header>
+
+        <figure>
+          <div class="media" style="aspect-ratio: 1440 / 810">
+            <video src="media/steve-ball.mp4" poster="media/steve-ball.jpg" width="1440" height="810" muted loop playsinline controls preload="none" aria-label="A person moves a red ball on a table, then the robot drives in, lowers its gripper and lifts the ball"></video>
+          </div>
+          <figcaption>Someone moves the ball, then Steve drives in and picks it up. 3× speed.</figcaption>
+        </figure>
+        <div class="pair even grasps">
+          <figure>
+            <div class="media" style="aspect-ratio: 1120 / 672">
+              <video src="media/steve-box.mp4" poster="media/steve-box.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="The robot drives around the table and lifts a tall yellow box"></video>
+            </div>
+            <figcaption>A tall box, after a drive around the table. 3× speed.</figcaption>
+          </figure>
+          <figure>
+            <div class="media" style="aspect-ratio: 1120 / 672">
+              <video src="media/steve-carton.mp4" poster="media/steve-carton.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="The robot moves around the table and lifts a small carton"></video>
+            </div>
+            <figcaption>A small carton. 4× speed.</figcaption>
+          </figure>
+        </div>
 
         <div class="demo" hidden>
           <div class="demo-copy">
@@ -179,15 +216,17 @@
       </section>
 
       <section class="more" aria-labelledby="more-h">
-        <h2 id="more-h">More on GitHub</h2>
+        <h2 id="more-h">More projects</h2>
         <ul class="rows">
           <li><a href="https://github.com/ItsShriks/steve_hardware_bringup"><strong>Steve hardware bring-up</strong><span>Starts the whole robot at power-on, and a doctor script that explains what is wrong when it doesn't.</span></a></li>
-          <li><a href="https://github.com/ItsShriks/Padh_Lo"><strong>Padh_Lo</strong><span>Reads invoices offline, trained on invoices it generates itself.</span></a></li>
           <li><a href="https://github.com/ItsShriks/RoboCompanion"><strong>RoboCompanion</strong><span>Follows a person using a depth camera and pose estimation.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/ur5_simulation"><strong>UR5 motion library</strong><span>Moves a simulated UR5 arm between joint positions or in straight lines, with a small AI helper that suggests code for it.</span></a></li>
           <li><a href="https://github.com/ItsShriks/Collective_Robotics"><strong>Collective Robotics</strong><span>Swarms that gather, forage and make decisions together. Team of two.</span></a></li>
           <li><a href="https://github.com/ItsShriks/HCIR---Human-centered-Interaction-in-Robotics"><strong>Pepper</strong><span>A simulated Pepper robot that recognises you, says hello and helps you pick a course.</span></a></li>
           <li><a href="https://github.com/ItsShriks/PrithviVision"><strong>PrithviVision</strong><span>Finds shadow-casting objects in aerial photos of Bonn.</span></a></li>
           <li><a href="https://github.com/ItsShriks/RoboGrasp"><strong>RoboGrasp</strong><span>Recognises an object first, then chooses how to grasp it.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/ProTeen"><strong>ProTeen</strong><span>Picks meals that fill your nutrition goals and puts them in your calendar.</span></a></li>
+          <li><a href="https://youtu.be/GEgVpdZj3tY"><strong>ROS 2 on a Mac</strong><span>A ten-minute video guide to running ROS 2, Gazebo and RViz on an M1 MacBook.</span></a></li>
         </ul>
       </section>
     </div>
