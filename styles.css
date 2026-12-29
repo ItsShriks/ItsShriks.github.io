@@ -140,6 +140,8 @@ figcaption { margin-top: .8rem; font-size: .9rem; letter-spacing: .003em; color:
 .mosaic figure:not(.tall) img { position: absolute; inset: 0; object-position: 60% 50%; }
 
 .rows { margin-top: 2rem; }
+.other { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.other + .rows { margin-top: 1.25rem; }
 .rows li { border-top: 1px solid var(--line); }
 .rows a, .plain li { display: grid; grid-template-columns: 1fr 1.6fr; gap: .2rem 2rem; padding: 1.15rem 0; color: var(--text); }
 .rows a:active { opacity: .5; }
