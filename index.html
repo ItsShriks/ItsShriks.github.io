@@ -215,6 +215,34 @@
         <p class="links"><a href="https://github.com/ItsShriks/JungleLook">Code on GitHub</a></p>
       </section>
 
+      <section class="project" id="padhlo">
+        <header class="project-head">
+          <h2>Padh_Lo learns to read invoices it made up itself</h2>
+          <p>Real invoices are private, so Padh_Lo generates its own and trains on those. A small YOLO11 model finds the tables and text sections, and text recognition reads them, all without sending a page to the cloud.</p>
+        </header>
+        <div class="pair even">
+          <figure>
+            <div class="media paper" style="aspect-ratio: 1080 / 1199"><img src="media/padhlo-blue.jpg" width="1080" height="1199" loading="lazy" alt="Made-up German invoice in blue, with boxes around its two tables and its text sections"></div>
+            <figcaption>The trained YOLO11 model on an invoice it was not trained on. The number is how sure it is.</figcaption>
+          </figure>
+          <figure>
+            <div class="media paper" style="aspect-ratio: 1080 / 1199"><img src="media/padhlo-red.jpg" width="1080" height="1199" loading="lazy" alt="Made-up German invoice in red, with boxes around its two tables and its text sections"></div>
+            <figcaption>The same model on a different design. All names and amounts are invented.</figcaption>
+          </figure>
+        </div>
+        <!-- From output/runs/detect/template_v13 in the repo: last epoch mAP50 0.977, section recall 0.96 in the confusion matrix. -->
+        <dl class="facts">
+          <div><dt>351</dt><dd>generated invoices used for training.</dd></div>
+          <div><dt>0.98</dt><dd>detection score (mAP50, where 1 is perfect) on 150 generated invoices kept out of training.</dd></div>
+          <div><dt>96%</dt><dd>of the text sections found in the same test.</dd></div>
+        </dl>
+        <header class="project-head sub">
+          <h3>Two models check the same page</h3>
+          <p>For other layouts there is an ensemble. Mask R-CNN and Faster R-CNN both look at the page, and where their boxes overlap, the surer one wins. Tesseract then adds text they missed, and a last check marks large gaps that nothing has explained yet.</p>
+        </header>
+        <p class="links"><a href="https://github.com/ItsShriks/Padh_Lo">Code on GitHub</a></p>
+      </section>
+
       <section class="project" id="ros2-mac">
         <header class="project-head">
           <h2>ROS 2 on a Mac, explained in ten minutes</h2>
