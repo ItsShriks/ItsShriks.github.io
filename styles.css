@@ -140,6 +140,8 @@ figcaption { margin-top: .8rem; font-size: .9rem; letter-spacing: .003em; color:
 .mosaic .tall .media { flex: none; aspect-ratio: 3 / 4; }
 .mosaic figure:not(.tall) img { position: absolute; inset: 0; object-position: 60% 50%; }
 
+.feature { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem); align-items: center; margin: 2rem 0 3rem; }
+.feature h3 + p { margin-top: .9rem; font-size: 1.1rem; color: var(--soft); }
 .rows { margin-top: 2rem; }
 .other { margin-top: clamp(3rem, 6vw, 4.5rem); }
 .other + .rows { margin-top: 1.25rem; }
@@ -184,7 +186,7 @@ footer { padding: clamp(5rem, 10vw, 8rem) 1.25rem 2.5rem; text-align: center; fo
   .facts dd { max-width: none; }
   .pair { gap: .75rem; }
   #junglelook .pair, .even, .wide-left, .wide-right { grid-template-columns: 1fr; }
-  .mosaic, .about { grid-template-columns: 1fr; }
+  .mosaic, .about, .feature { grid-template-columns: 1fr; }
   .mosaic figure:not(.tall) .media { flex: none; aspect-ratio: 16 / 9; }
   .about img { max-width: 14rem; }
   .planner .media { aspect-ratio: 1000 / 644; }
