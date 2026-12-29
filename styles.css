@@ -143,6 +143,8 @@ figcaption { margin-top: .8rem; font-size: .9rem; letter-spacing: .003em; color:
 .rows { margin-top: 2rem; }
 .other { margin-top: clamp(3rem, 6vw, 4.5rem); }
 .other + .rows { margin-top: 1.25rem; }
+.planner { margin-top: 1.25rem; }
+.planner .media { aspect-ratio: 2000 / 689; box-shadow: 0 0 0 1px var(--line); }
 .rows li { border-top: 1px solid var(--line); }
 .rows a, .plain li { display: grid; grid-template-columns: 1fr 1.6fr; gap: .2rem 2rem; padding: 1.15rem 0; color: var(--text); }
 .rows a:active { opacity: .5; }
@@ -185,6 +187,7 @@ footer { padding: clamp(5rem, 10vw, 8rem) 1.25rem 2.5rem; text-align: center; fo
   .mosaic, .about { grid-template-columns: 1fr; }
   .mosaic figure:not(.tall) .media { flex: none; aspect-ratio: 16 / 9; }
   .about img { max-width: 14rem; }
+  .planner .media { aspect-ratio: 1000 / 644; }
   .rows a { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
