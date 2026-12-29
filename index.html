@@ -232,13 +232,13 @@
         </div>
         <!-- From output/runs/detect/template_v13 in the repo: last epoch mAP50 0.977, section recall 0.96 in the confusion matrix. -->
         <dl class="facts">
-          <div><dt>351</dt><dd>generated invoices used for training.</dd></div>
+          <div><dt>350</dt><dd>generated invoices used for training.</dd></div>
           <div><dt>0.98</dt><dd>detection score (mAP50, where 1 is perfect) on 150 generated invoices kept out of training.</dd></div>
           <div><dt>96%</dt><dd>of the text sections found in the same test.</dd></div>
         </dl>
         <header class="project-head sub">
-          <h3>Two models check the same page</h3>
-          <p>For other layouts there is an ensemble. Mask R-CNN and Faster R-CNN both look at the page, and where their boxes overlap, the surer one wins. Tesseract then adds text they missed, and a last check marks large gaps that nothing has explained yet.</p>
+          <h3>Several models check the same page</h3>
+          <p>One model can miss what another sees, so Padh_Lo can also run an ensemble. One version merges the boxes from YOLO11 and Mask R-CNN, then reads the text inside them with Tesseract. The other pairs Mask R-CNN with Faster R-CNN, keeps the surer box where they overlap and uses Tesseract to add text they missed.</p>
         </header>
         <p class="links"><a href="https://github.com/ItsShriks/Padh_Lo">Code on GitHub</a></p>
       </section>
