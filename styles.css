@@ -148,15 +148,17 @@ figcaption { margin-top: .8rem; font-size: .9rem; letter-spacing: .003em; color:
 .side { margin-top: clamp(6rem, 13vw, 10.5rem); padding: clamp(3.5rem, 7vw, 5.5rem) 0; background: var(--tile); }
 .side h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
 .side .project-head { margin-bottom: 2rem; }
-.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
-.card { padding: 1.25rem 1.25rem 1.5rem; border-radius: var(--radius); background: var(--bg); }
-.card h3 { margin-top: 1.5rem; font-size: 1.35rem; }
-.card h3 ~ p:not(.links) { margin-top: .6rem; color: var(--soft); }
+.cards { display: grid; gap: 1.25rem; }
+.card { padding: clamp(1.25rem, 3vw, 2.25rem); border-radius: var(--radius); background: var(--bg); }
+.card h3 { font-size: 1.5rem; }
+.card h3 ~ p:not(.links) { margin-top: .6rem; max-width: 38em; color: var(--soft); }
 .card .links { margin-top: .9rem; }
-.phones, .card .crop { height: 24rem; border-radius: calc(var(--radius) - .5rem); overflow: hidden; }
-.phones { display: flex; justify-content: center; gap: 1rem; padding: 1.75rem 1rem 0; background: var(--tile); }
-.phone { flex: 0 1 13rem; }
-.phone img { width: 100%; height: auto; border-radius: 1.4rem; box-shadow: 0 0 0 1px var(--line), 0 .75rem 2rem rgba(0, 0, 0, .12); }
+.phones { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1rem, 2.2vw, 1.75rem); margin-top: 2.25rem; }
+.phones figcaption { text-align: center; }
+.phone { display: block; padding: .3rem; border-radius: 1.75rem; background: #1d1d1f; box-shadow: 0 0 0 1px var(--line); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 1.45rem; }
+.split { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+.card .crop { height: 18rem; border-radius: calc(var(--radius) - .5rem); }
 .card .crop img { object-fit: cover; object-position: top; }
 .rows li { border-top: 1px solid var(--line); }
 .rows a, .plain li { display: grid; grid-template-columns: 1fr 1.6fr; gap: .2rem 2rem; padding: 1.15rem 0; color: var(--text); }
@@ -200,10 +202,19 @@ footer { padding: clamp(5rem, 10vw, 8rem) 1.25rem 2.5rem; text-align: center; fo
   .mosaic, .about, .feature { grid-template-columns: 1fr; }
   .mosaic figure:not(.tall) .media { flex: none; aspect-ratio: 16 / 9; }
   .about img { max-width: 14rem; }
-  .cards { grid-template-columns: 1fr; }
-  .phones, .card .crop { height: 20rem; }
+  .split { grid-template-columns: 1fr; }
+  .phones { grid-template-columns: 1fr 1fr; gap: 1.5rem .75rem; }
+  .phone { padding: .2rem; border-radius: 1.2rem; }
+  .phone img { border-radius: 1rem; }
   .wide-only { display: none; }
   .rows a { grid-template-columns: 1fr; }
+}
+@media (max-width: 24rem) {
+  .bar-inner, .bar-links { gap: .6rem; }
+  .bar a { font-size: .8125rem; }
+}
+@media (max-width: 21rem) {
+  .bar-links [href="#about"] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; }

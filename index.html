@@ -20,7 +20,7 @@
       <div class="bar-links">
         <a href="#work">Robots</a>
         <a class="wide-only" href="#papers">Papers</a>
-        <a href="#side" aria-label="Side projects">Side<span class="wide-only"> projects</span></a>
+        <a href="#hobbies">Hobbies</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
@@ -283,34 +283,56 @@
       <p class="links"><a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en">Google Scholar</a></p>
     </section>
 
-    <div class="side" id="side">
-      <section aria-labelledby="side-h">
+    <div class="side" id="hobbies">
+      <section aria-labelledby="hobbies-h">
         <header class="project-head">
-          <h2 id="side-h">On the side</h2>
-          <p>Hobby projects and experiments from outside robotics.</p>
+          <h2 id="hobbies-h">Hobbies</h2>
+          <p>Projects and experiments from outside robotics.</p>
         </header>
         <div class="cards">
           <article class="card" id="proteen">
-            <div class="phones">
-              <picture class="phone">
-                <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-plan-dark.jpg">
-                <img src="media/proteen-app-plan-light.jpg" width="684" height="1497" loading="lazy" alt="ProTeen app, plan screen: one day's meals with bars for protein, calories, iron and fiber">
-              </picture>
-              <picture class="phone">
-                <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-nutrition-dark.jpg">
-                <img src="media/proteen-app-nutrition-light.jpg" width="684" height="1497" loading="lazy" alt="ProTeen app, nutrition screen: daily averages for the week compared with the goals">
-              </picture>
-            </div>
             <h3>ProTeen plans my meals</h3>
             <p>It fills a week with meals that fit my nutrition goals and the supermarket's offers, then writes the shopping list. It began as a Python script with a web planner, and I'm now turning it into a phone app.</p>
             <p class="links"><a href="https://github.com/ItsShriks/ProTeen">Web planner on GitHub</a></p>
+            <div class="phones">
+              <figure>
+                <picture class="phone">
+                  <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-plan-dark.jpg">
+                  <img src="media/proteen-app-plan-light.jpg" width="689" height="1497" loading="lazy" alt="ProTeen app, Plan screen: four meals for Wednesday, with bars for protein, calories, iron and fiber">
+                </picture>
+                <figcaption>Plan the week</figcaption>
+              </figure>
+              <figure>
+                <picture class="phone">
+                  <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-meals-dark.jpg">
+                  <img src="media/proteen-app-meals-light.jpg" width="689" height="1497" loading="lazy" alt="ProTeen app, Meals screen: searchable list filtered to breakfasts, each with protein, calories, iron and cooking time">
+                </picture>
+                <figcaption>Pick from 82 meals</figcaption>
+              </figure>
+              <figure>
+                <picture class="phone">
+                  <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-shopping-dark.jpg">
+                  <img src="media/proteen-app-shopping-light.jpg" width="689" height="1497" loading="lazy" alt="ProTeen app, Shopping screen: ingredients to tick off, with a button to add them to Reminders">
+                </picture>
+                <figcaption>Get the shopping list</figcaption>
+              </figure>
+              <figure>
+                <picture class="phone">
+                  <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-nutrition-dark.jpg">
+                  <img src="media/proteen-app-nutrition-light.jpg" width="689" height="1497" loading="lazy" alt="ProTeen app, Nutrition screen: daily averages of protein, energy, fat, carbs and iron compared with the goals">
+                </picture>
+                <figcaption>See how the week adds up</figcaption>
+              </figure>
+            </div>
           </article>
-          <article class="card" id="padhlo">
+          <article class="card split" id="padhlo">
             <div class="media paper crop"><img src="media/padhlo-blue.jpg" width="1080" height="1199" loading="lazy" alt="Made-up German invoice with boxes around its two tables and its text sections"></div>
-            <h3>Padh_Lo reads invoices</h3>
-            <!-- From output/runs/detect/template_v13 in the repo: last epoch mAP50 0.977. -->
-            <p>Real invoices are private, so it trains on 350 it made up itself. On 150 more that it hadn't seen, its YOLO11 model scored 0.98 out of 1 (mAP50) at finding tables and text. It can also run an ensemble, where several models check the same page.</p>
-            <p class="links"><a href="https://github.com/ItsShriks/Padh_Lo">Code on GitHub</a></p>
+            <div>
+              <h3>Padh_Lo reads invoices</h3>
+              <!-- From output/runs/detect/template_v13 in the repo: last epoch mAP50 0.977. -->
+              <p>Real invoices are private, so it trains on 350 it made up itself. On 150 more that it hadn't seen, its YOLO11 model scored 0.98 out of 1 (mAP50) at finding tables and text. It can also run an ensemble, where several models check the same page.</p>
+              <p class="links"><a href="https://github.com/ItsShriks/Padh_Lo">Code on GitHub</a></p>
+            </div>
           </article>
         </div>
         <ul class="rows">
