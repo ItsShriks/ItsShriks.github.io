@@ -143,10 +143,21 @@ figcaption { margin-top: .8rem; font-size: .9rem; letter-spacing: .003em; color:
 .feature { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem); align-items: center; margin: 2rem 0 3rem; }
 .feature h3 + p { margin-top: .9rem; font-size: 1.1rem; color: var(--soft); }
 .rows { margin-top: 2rem; }
-.other { margin-top: clamp(3rem, 6vw, 4.5rem); }
-.other + .rows { margin-top: 1.25rem; }
-.planner { margin-top: 1.25rem; }
-.planner .media { aspect-ratio: 2000 / 689; box-shadow: 0 0 0 1px var(--line); }
+
+/* Side projects: a quieter band, set apart from the robots */
+.side { margin-top: clamp(6rem, 13vw, 10.5rem); padding: clamp(3.5rem, 7vw, 5.5rem) 0; background: var(--tile); }
+.side h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
+.side .project-head { margin-bottom: 2rem; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.card { padding: 1.25rem 1.25rem 1.5rem; border-radius: var(--radius); background: var(--bg); }
+.card h3 { margin-top: 1.5rem; font-size: 1.35rem; }
+.card h3 ~ p:not(.links) { margin-top: .6rem; color: var(--soft); }
+.card .links { margin-top: .9rem; }
+.phones, .card .crop { height: 24rem; border-radius: calc(var(--radius) - .5rem); overflow: hidden; }
+.phones { display: flex; justify-content: center; gap: 1rem; padding: 1.75rem 1rem 0; background: var(--tile); }
+.phone { flex: 0 1 13rem; }
+.phone img { width: 100%; height: auto; border-radius: 1.4rem; box-shadow: 0 0 0 1px var(--line), 0 .75rem 2rem rgba(0, 0, 0, .12); }
+.card .crop img { object-fit: cover; object-position: top; }
 .rows li { border-top: 1px solid var(--line); }
 .rows a, .plain li { display: grid; grid-template-columns: 1fr 1.6fr; gap: .2rem 2rem; padding: 1.15rem 0; color: var(--text); }
 .rows a:active { opacity: .5; }
@@ -189,7 +200,9 @@ footer { padding: clamp(5rem, 10vw, 8rem) 1.25rem 2.5rem; text-align: center; fo
   .mosaic, .about, .feature { grid-template-columns: 1fr; }
   .mosaic figure:not(.tall) .media { flex: none; aspect-ratio: 16 / 9; }
   .about img { max-width: 14rem; }
-  .planner .media { aspect-ratio: 1000 / 644; }
+  .cards { grid-template-columns: 1fr; }
+  .phones, .card .crop { height: 20rem; }
+  .wide-only { display: none; }
   .rows a { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {

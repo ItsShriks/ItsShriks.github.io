@@ -18,9 +18,10 @@
     <nav class="bar-inner" aria-label="Main">
       <a class="bar-name" href="#top">Shrikar Nakhye</a>
       <div class="bar-links">
-        <a href="#work">Work</a>
+        <a href="#work">Robots</a>
+        <a class="wide-only" href="#papers">Papers</a>
+        <a href="#side" aria-label="Side projects">Side<span class="wide-only"> projects</span></a>
         <a href="#about">About</a>
-        <a href="#papers">Papers</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -35,70 +36,20 @@
       <div class="pair even">
         <figure>
           <div class="media" style="aspect-ratio: 1120 / 672">
-            <video style="transform: scale(1.04)" src="media/nav-sim.mp4" poster="media/nav-sim.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="A robot driving through a simulated furnished apartment"></video>
-          </div>
-          <figcaption>Robot Butler crossing a simulated apartment. 8× speed.</figcaption>
-        </figure>
-        <figure>
-          <div class="media" style="aspect-ratio: 1120 / 672">
             <video src="media/steve-can.mp4" poster="media/steve-can.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="The real robot, a wheeled base with a UR5e arm, drives around a table and lifts a can from among other objects"></video>
           </div>
           <figcaption>Steve driving around a table to pick up a can. 3× speed.</figcaption>
+        </figure>
+        <figure>
+          <div class="media" style="aspect-ratio: 1120 / 672">
+            <video style="transform: scale(1.04)" src="media/nav-sim.mp4" poster="media/nav-sim.jpg" width="1120" height="672" muted loop playsinline controls preload="none" aria-label="A robot driving through a simulated furnished apartment"></video>
+          </div>
+          <figcaption>Robot Butler crossing a simulated apartment. 8× speed.</figcaption>
         </figure>
       </div>
     </section>
 
     <div id="work">
-
-      <section class="project" id="butler">
-        <header class="project-head">
-          <h2>Robot Butler finds its way around a home</h2>
-          <p>A student lab project by a team of three. The robot maps a simulated apartment, works out where it is and drives to a goal around the furniture, using Nav2, SLAM Toolbox and AMCL.</p>
-        </header>
-        <figure>
-          <div class="media" style="aspect-ratio: 1440 / 648">
-            <video src="media/nav-map.mp4" poster="media/nav-map.jpg" width="1440" height="648" muted loop playsinline controls preload="none" aria-label="Navigation map with obstacle zones in cyan as the robot drives through it"></video>
-          </div>
-          <figcaption>What the robot knows: cyan and magenta mark the space it keeps away from. 8× speed.</figcaption>
-        </figure>
-        <p class="links">
-          <a href="https://github.com/ItsShriks/steve_navigation">Code on GitHub</a>
-          <button class="watch" type="button" data-youtube="AQ3ABNLKbD4" data-title="Robot Butler in a simulated apartment" hidden>Watch the full video</button>
-        </p>
-      </section>
-
-      <section class="project" id="explore">
-        <header class="project-head">
-          <h2>A real robot explores the hallways</h2>
-          <p>A university course project by a team of four. The robot plans a path around obstacles, works out where it is on a map and heads into places it hasn't mapped yet.</p>
-        </header>
-        <figure>
-          <div class="media" style="aspect-ratio: 1280 / 576"><img src="media/explore.jpg" width="1280" height="576" loading="lazy" alt="A low wheeled robot in a hallway next to the map it is building, with its planned path in green"></div>
-          <figcaption>The robot, the map it builds as it goes and the view from its camera. The green line is its planned path.</figcaption>
-        </figure>
-        <p class="links">
-          <button class="watch" type="button" data-youtube="zN3ATKQiD_Q" data-title="Path planning on the real robot" hidden>Watch it plan a path</button>
-          <button class="watch" type="button" data-youtube="NXmBG4yzAeA" data-title="Localisation on the real robot" hidden>Watch it find itself</button>
-          <button class="watch" type="button" data-youtube="VE6knOc_trA" data-title="Exploration on the real robot" hidden>Watch it explore</button>
-        </p>
-      </section>
-
-      <section class="project" id="home">
-        <header class="project-head">
-          <h2>Point at it, and the robot knows which one you mean</h2>
-          <p>In the b-it-bots RoboCup@Home team, we built pointing detection for the Toyota HSR together. It extends a line from your hand and checks which object it hits. I did the person following, which lets the robot come along behind you. The team completed the "Help Me Carry" task at RoboCup German Open 2025.</p>
-        </header>
-        <figure>
-          <div class="media" style="aspect-ratio: 16 / 9">
-            <video src="media/pointing.mp4" poster="media/pointing.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A person points at two bottles in turn and the chosen bottle's box turns green"></video>
-          </div>
-          <figcaption>The red line follows the hand. The bottle it points at turns green. Sped up.</figcaption>
-        </figure>
-        <figure class="narrow">
-          <div class="media" style="aspect-ratio: 651 / 367"><img src="media/hsr.jpg" width="651" height="367" loading="lazy" alt="Toyota HSR home robot holding a blue mug beside a table"></div>
-          <figcaption>The Toyota HSR in our lab.</figcaption>
-        </figure>
-      </section>
 
       <section class="project" id="steve">
         <header class="project-head">
@@ -177,6 +128,56 @@
         </p>
       </section>
 
+      <section class="project" id="home">
+        <header class="project-head">
+          <h2>Point at it, and the robot knows which one you mean</h2>
+          <p>In the b-it-bots RoboCup@Home team, we built pointing detection for the Toyota HSR together. It extends a line from your hand and checks which object it hits. I did the person following, which lets the robot come along behind you. The team completed the "Help Me Carry" task at RoboCup German Open 2025.</p>
+        </header>
+        <figure>
+          <div class="media" style="aspect-ratio: 16 / 9">
+            <video src="media/pointing.mp4" poster="media/pointing.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A person points at two bottles in turn and the chosen bottle's box turns green"></video>
+          </div>
+          <figcaption>The red line follows the hand. The bottle it points at turns green. Sped up.</figcaption>
+        </figure>
+        <figure class="narrow">
+          <div class="media" style="aspect-ratio: 651 / 367"><img src="media/hsr.jpg" width="651" height="367" loading="lazy" alt="Toyota HSR home robot holding a blue mug beside a table"></div>
+          <figcaption>The Toyota HSR in our lab.</figcaption>
+        </figure>
+      </section>
+
+      <section class="project" id="explore">
+        <header class="project-head">
+          <h2>A real robot explores the hallways</h2>
+          <p>A university course project by a team of four. The robot plans a path around obstacles, works out where it is on a map and heads into places it hasn't mapped yet.</p>
+        </header>
+        <figure>
+          <div class="media" style="aspect-ratio: 1280 / 576"><img src="media/explore.jpg" width="1280" height="576" loading="lazy" alt="A low wheeled robot in a hallway next to the map it is building, with its planned path in green"></div>
+          <figcaption>The robot, the map it builds as it goes and the view from its camera. The green line is its planned path.</figcaption>
+        </figure>
+        <p class="links">
+          <button class="watch" type="button" data-youtube="zN3ATKQiD_Q" data-title="Path planning on the real robot" hidden>Watch it plan a path</button>
+          <button class="watch" type="button" data-youtube="NXmBG4yzAeA" data-title="Localisation on the real robot" hidden>Watch it find itself</button>
+          <button class="watch" type="button" data-youtube="VE6knOc_trA" data-title="Exploration on the real robot" hidden>Watch it explore</button>
+        </p>
+      </section>
+
+      <section class="project" id="butler">
+        <header class="project-head">
+          <h2>Robot Butler finds its way around a home</h2>
+          <p>A student lab project by a team of three. The robot maps a simulated apartment, works out where it is and drives to a goal around the furniture, using Nav2, SLAM Toolbox and AMCL.</p>
+        </header>
+        <figure>
+          <div class="media" style="aspect-ratio: 1440 / 648">
+            <video src="media/nav-map.mp4" poster="media/nav-map.jpg" width="1440" height="648" muted loop playsinline controls preload="none" aria-label="Navigation map with obstacle zones in cyan as the robot drives through it"></video>
+          </div>
+          <figcaption>What the robot knows: cyan and magenta mark the space it keeps away from. 8× speed.</figcaption>
+        </figure>
+        <p class="links">
+          <a href="https://github.com/ItsShriks/steve_ros2_ws">Code on GitHub</a>
+          <button class="watch" type="button" data-youtube="AQ3ABNLKbD4" data-title="Robot Butler in a simulated apartment" hidden>Watch the full video</button>
+        </p>
+      </section>
+
       <section class="project" id="sakar">
         <header class="project-head">
           <h2>Robots built from the wheels up, in Pune</h2>
@@ -215,34 +216,6 @@
         <p class="links"><a href="https://github.com/ItsShriks/JungleLook">Code on GitHub</a></p>
       </section>
 
-      <section class="project" id="padhlo">
-        <header class="project-head">
-          <h2>Padh_Lo learns to read invoices it made up itself</h2>
-          <p>Real invoices are private, so Padh_Lo generates its own and trains on those. A small YOLO11 model finds the tables and text sections, and text recognition reads them, all without sending a page to the cloud.</p>
-        </header>
-        <div class="pair even">
-          <figure>
-            <div class="media paper" style="aspect-ratio: 1080 / 1199"><img src="media/padhlo-blue.jpg" width="1080" height="1199" loading="lazy" alt="Made-up German invoice in blue, with boxes around its two tables and its text sections"></div>
-            <figcaption>The trained YOLO11 model on an invoice it was not trained on. The number is how sure it is.</figcaption>
-          </figure>
-          <figure>
-            <div class="media paper" style="aspect-ratio: 1080 / 1199"><img src="media/padhlo-red.jpg" width="1080" height="1199" loading="lazy" alt="Made-up German invoice in red, with boxes around its two tables and its text sections"></div>
-            <figcaption>The same model on a different design. All names and amounts are invented.</figcaption>
-          </figure>
-        </div>
-        <!-- From output/runs/detect/template_v13 in the repo: last epoch mAP50 0.977, section recall 0.96 in the confusion matrix. -->
-        <dl class="facts">
-          <div><dt>350</dt><dd>generated invoices used for training.</dd></div>
-          <div><dt>0.98</dt><dd>detection score (mAP50, where 1 is perfect) on 150 generated invoices kept out of training.</dd></div>
-          <div><dt>96%</dt><dd>of the text sections found in the same test.</dd></div>
-        </dl>
-        <header class="project-head sub">
-          <h3>Several models check the same page</h3>
-          <p>One model can miss what another sees, so Padh_Lo can also run an ensemble. One version merges the boxes from YOLO11 and Mask R-CNN, then reads the text inside them with Tesseract. The other pairs Mask R-CNN with Faster R-CNN, keeps the surer box where they overlap and uses Tesseract to add text they missed.</p>
-        </header>
-        <p class="links"><a href="https://github.com/ItsShriks/Padh_Lo">Code on GitHub</a></p>
-      </section>
-
       <section class="project" id="ros2-mac">
         <header class="project-head">
           <h2>ROS 2 on a Mac, explained in ten minutes</h2>
@@ -265,7 +238,7 @@
       </section>
 
       <section class="more" aria-labelledby="more-h">
-        <h2 id="more-h">More projects</h2>
+        <h2 id="more-h">More robots</h2>
         <div class="feature" id="pepper">
           <figure>
             <div class="media" style="aspect-ratio: 16 / 9">
@@ -284,44 +257,10 @@
           <li><a href="https://github.com/ItsShriks/RoboCompanion"><strong>RoboCompanion</strong><span>Follows a person using a depth camera and pose estimation.</span></a></li>
           <li><a href="https://github.com/ItsShriks/ur5_simulation"><strong>UR5 motion library</strong><span>Moves a simulated UR5 arm between joint positions or in straight lines, with a small AI helper that suggests code for it.</span></a></li>
           <li><a href="https://github.com/ItsShriks/Collective_Robotics"><strong>Collective Robotics</strong><span>Swarms that gather, forage and make decisions together. Team of two.</span></a></li>
-          <li><a href="https://github.com/ItsShriks/PrithviVision"><strong>PrithviVision</strong><span>Finds shadow-casting objects in aerial photos of Bonn.</span></a></li>
           <li><a href="https://github.com/ItsShriks/RoboGrasp"><strong>RoboGrasp</strong><span>Recognises an object first, then chooses how to grasp it.</span></a></li>
-        </ul>
-        <h3 class="other">Other work</h3>
-        <figure class="planner">
-          <div class="media">
-            <picture>
-              <source media="(max-width: 46rem) and (prefers-color-scheme: dark)" srcset="media/proteen-dark-small.jpg">
-              <source media="(max-width: 46rem)" srcset="media/proteen-light-small.jpg">
-              <source media="(prefers-color-scheme: dark)" srcset="media/proteen-dark.jpg">
-              <img src="media/proteen-light.jpg" width="2000" height="689" loading="lazy" alt="ProTeen's weekly planner: meals for each day, with bars showing protein, calories, iron and fiber against the daily goals">
-            </picture>
-          </div>
-          <figcaption>From a weekly plan made by ProTeen. The bars compare each day with its nutrition goals. The offers shown are made up.</figcaption>
-        </figure>
-        <ul class="rows">
-          <li><a href="https://github.com/ItsShriks/ProTeen"><strong>ProTeen</strong><span>A weekly meal planner in Python. It picks meals that fit your nutrition goals and this week's supermarket offers, then writes the shopping list and a calendar file.</span></a></li>
-          <li><a href="https://github.com/ItsShriks/ShriKeShortcuts"><strong>ShriKeShortcuts</strong><span>Eight Apple Shortcuts for everyday jobs, from a spoken morning summary to logging food from a photo.</span></a></li>
         </ul>
       </section>
     </div>
-
-    <section class="about" id="about">
-      <img src="images/portrait.jpg" width="640" height="853" loading="lazy" alt="Portrait of Shrikar Nakhye">
-      <div>
-        <h2>About</h2>
-        <p>I study Autonomous Systems at Hochschule Bonn-Rhein-Sieg in Bonn, after a degree in mechatronics in Pune. Away from robots I play chess and travel.</p>
-        <ol class="path">
-          <li><span class="when">2026</span><span>Master thesis on Steve, with the Humanoid Robots Lab, University of Bonn</span></li>
-          <li><span class="when">2025–26</span><span>Offline document reading at Navilan Solutions, Bonn</span></li>
-          <li><span class="when">2024–25</span><span>Forest point clouds at Hochschule Bonn-Rhein-Sieg</span></li>
-          <li><span class="when">2024</span><span>Joined the b-it-bots RoboCup@Home team</span></li>
-          <li><span class="when">2021–23</span><span>Autonomous robots at Sakar Robotics, Pune</span></li>
-          <li><span class="when">2021</span><span>Picking arm and laser scanner research at LearnByResearch</span></li>
-          <li><span class="when">2019</span><span>First industrial robots, ABB arms at SSIG, Pune</span></li>
-        </ol>
-      </div>
-    </section>
 
     <section class="papers" id="papers">
       <h2>Papers</h2>
@@ -342,6 +281,60 @@
         <li><strong>Development of Low-Cost LiDAR Scanner for Indoor Mapping</strong><span>IJISET, 2021</span></li>
       </ul>
       <p class="links"><a href="https://scholar.google.com/citations?user=-kVcoO8AAAAJ&amp;hl=en">Google Scholar</a></p>
+    </section>
+
+    <div class="side" id="side">
+      <section aria-labelledby="side-h">
+        <header class="project-head">
+          <h2 id="side-h">On the side</h2>
+          <p>Hobby projects and experiments from outside robotics.</p>
+        </header>
+        <div class="cards">
+          <article class="card" id="proteen">
+            <div class="phones">
+              <picture class="phone">
+                <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-plan-dark.jpg">
+                <img src="media/proteen-app-plan-light.jpg" width="684" height="1497" loading="lazy" alt="ProTeen app, plan screen: one day's meals with bars for protein, calories, iron and fiber">
+              </picture>
+              <picture class="phone">
+                <source media="(prefers-color-scheme: dark)" srcset="media/proteen-app-nutrition-dark.jpg">
+                <img src="media/proteen-app-nutrition-light.jpg" width="684" height="1497" loading="lazy" alt="ProTeen app, nutrition screen: daily averages for the week compared with the goals">
+              </picture>
+            </div>
+            <h3>ProTeen plans my meals</h3>
+            <p>It fills a week with meals that fit my nutrition goals and the supermarket's offers, then writes the shopping list. It began as a Python script with a web planner, and I'm now turning it into a phone app.</p>
+            <p class="links"><a href="https://github.com/ItsShriks/ProTeen">Web planner on GitHub</a></p>
+          </article>
+          <article class="card" id="padhlo">
+            <div class="media paper crop"><img src="media/padhlo-blue.jpg" width="1080" height="1199" loading="lazy" alt="Made-up German invoice with boxes around its two tables and its text sections"></div>
+            <h3>Padh_Lo reads invoices</h3>
+            <!-- From output/runs/detect/template_v13 in the repo: last epoch mAP50 0.977. -->
+            <p>Real invoices are private, so it trains on 350 it made up itself. On 150 more that it hadn't seen, its YOLO11 model scored 0.98 out of 1 (mAP50) at finding tables and text. It can also run an ensemble, where several models check the same page.</p>
+            <p class="links"><a href="https://github.com/ItsShriks/Padh_Lo">Code on GitHub</a></p>
+          </article>
+        </div>
+        <ul class="rows">
+          <li><a href="https://github.com/ItsShriks/PrithviVision"><strong>PrithviVision</strong><span>Finds shadow-casting objects in aerial photos of Bonn.</span></a></li>
+          <li><a href="https://github.com/ItsShriks/ShriKeShortcuts"><strong>ShriKeShortcuts</strong><span>Eight Apple Shortcuts for everyday jobs, from a spoken morning summary to logging food from a photo.</span></a></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="about" id="about">
+      <img src="images/portrait.jpg" width="640" height="853" loading="lazy" alt="Portrait of Shrikar Nakhye">
+      <div>
+        <h2>About</h2>
+        <p>I study Autonomous Systems at Hochschule Bonn-Rhein-Sieg in Bonn, after a degree in mechatronics in Pune. Away from robots I play chess and travel.</p>
+        <ol class="path">
+          <li><span class="when">2026</span><span>Master thesis on Steve, with the Humanoid Robots Lab, University of Bonn</span></li>
+          <li><span class="when">2025–26</span><span>Offline document reading at Navilan Solutions, Bonn</span></li>
+          <li><span class="when">2024–25</span><span>Forest point clouds at Hochschule Bonn-Rhein-Sieg</span></li>
+          <li><span class="when">2024</span><span>Joined the b-it-bots RoboCup@Home team</span></li>
+          <li><span class="when">2021–23</span><span>Autonomous robots at Sakar Robotics, Pune</span></li>
+          <li><span class="when">2021</span><span>Picking arm and laser scanner research at LearnByResearch</span></li>
+          <li><span class="when">2019</span><span>First industrial robots, ABB arms at SSIG, Pune</span></li>
+        </ol>
+      </div>
     </section>
 
     <section class="contact" id="contact">
